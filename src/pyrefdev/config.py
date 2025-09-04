@@ -110,6 +110,7 @@ _packages = [
     Package(pypi="cattrs", index_url="https://catt.rs/en/stable/"),
     Package(pypi="causal-learn", namespaces=["causallearn"], index_url="https://causal-learn.readthedocs.io/en/latest/"),
     Package(pypi="cbor2", index_url="https://cbor2.readthedocs.io/en/latest/"),
+    Package(pypi="celery", index_url="https://docs.celeryq.dev/en/stable/"),
     Package(pypi="chardet", index_url="https://chardet.readthedocs.io/en/latest/"),
     Package(pypi="charset-normalizer", index_url="https://charset-normalizer.readthedocs.io/en/latest/"),
     Package(pypi="checkdigit", index_url="https://checkdigit.readthedocs.io/en/latest/"),

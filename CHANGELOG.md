@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-Nothing noticeable unreleased.
+- Support [Celery](https://docs.celeryq.dev/en/stable/).
 
 ## v2026.2
 
