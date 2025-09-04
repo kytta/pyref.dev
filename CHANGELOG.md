@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-Nothing noticeable unreleased.
+- Support [uWSGI](https://uwsgi-docs.readthedocs.io/en/latest/).
 
 ## v2026.2
 

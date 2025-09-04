@@ -593,6 +593,7 @@ _packages = [
     Package(pypi="urlextract", index_url="https://urlextract.readthedocs.io/en/latest/"),
     Package(pypi="urllib3", index_url="https://urllib3.readthedocs.io/en/stable/reference/index.html"),
     Package(pypi="usort", index_url="https://usort.readthedocs.io/en/stable/"),
+    Package(pypi="uWSGI", namespaces=["uwsgi"], index_url="https://uwsgi-docs.readthedocs.io/en/latest/"),
     Package(pypi="validator-collection", index_url="https://validator-collection.readthedocs.io/en/latest/"),
     Package(pypi="verboselogs", index_url="https://verboselogs.readthedocs.io/en/latest/"),
     Package(pypi="versioningit", index_url="https://versioningit.readthedocs.io/en/stable/"),
