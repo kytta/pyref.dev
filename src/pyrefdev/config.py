@@ -173,6 +173,7 @@ _packages = [
     Package(pypi="django-tables2", index_url="https://django-tables2.readthedocs.io/en/latest/"),
     Package(pypi="django-trench", namespaces=["trench"], index_url="https://django-trench.readthedocs.io/en/latest/"),
     Package(pypi="djangorestframework-simplejwt", namespaces=["rest_framework_simplejwt"], index_url="https://django-rest-framework-simplejwt.readthedocs.io/en/latest/"),
+    Package(pypi="dnspython", namespaces=["dns"], index_url="https://dnspython.readthedocs.io/en/latest/"),
     Package(pypi="domdf-python-tools", index_url="https://domdf-python-tools.readthedocs.io/en/latest/"),
     Package(pypi="donfig", index_url="https://donfig.readthedocs.io/en/latest/"),
     Package(pypi="dotty-dict", index_url="https://dotty-dict.readthedocs.io/en/latest/"),
